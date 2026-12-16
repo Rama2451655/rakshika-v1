@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rakshika</string>
+    <string name="nexa_accessibility_desc">Allows Rakshika to swipe Reels/Shorts, type dictated sentences, tap Send, and lock the screen when requested by voice.</string>
+</resources>
